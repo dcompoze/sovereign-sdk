@@ -290,7 +290,7 @@ Adding the following transaction to batch:
       }
     }
   },
-  "chain_hash": "0x1d388dbc1c85b3f1719fc67bb04585b751b73eb134944572b1e3bcf603a5e274",
+  "chain_hash": "0x1f9ac2d4393d8a529cba29c8950a041077eb2822fca9406467f326118b49faa2",
   "details": {
     "max_priority_fee_bips": 0,
     "max_fee": "100000000",
