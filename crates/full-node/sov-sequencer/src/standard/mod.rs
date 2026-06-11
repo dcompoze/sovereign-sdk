@@ -713,6 +713,7 @@ where
             match self.produce_batch().await {
                 Ok(Some(batch)) => {
                     self.publish_batch(&batch).await?;
+                    self.inner.lock().await.assembled_batch = None; // FIX (dcompoze)
                 }
                 Ok(None) => {}
                 Err(e) => {
